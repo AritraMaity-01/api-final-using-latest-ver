@@ -52,7 +52,7 @@ app.add_middleware(
 
 @app.get("/")
 def root() -> dict[str, str]:
-    return {"message": "Server is up and running"}
+    return {"message": "Server is up and running send your request!"}
 
 
 app.include_router(inspector.router)
